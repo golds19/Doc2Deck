@@ -1,0 +1,10 @@
+qdrant-client
+numpy
+fastapi
+inngest
+streamlit
+llama-index-core
+llama-index-readers-file
+python-dotenv
+uvicorn
+openai
